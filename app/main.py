@@ -22,6 +22,9 @@ app = FastAPI(
     title=settings.APP_NAME,
     description="PaySplit salary allocation and financial management API.",
     version="1.0.0",
+    docs_url="/docs",
+    redoc_url="/redoc",
+    openapi_url="/openapi.json",
 )
 
 app.include_router(auth_router, prefix=settings.API_V1_PREFIX)
