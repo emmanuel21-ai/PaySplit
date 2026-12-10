@@ -1,0 +1,17 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pydantic
+pydantic-settings
+alembic
+python-multipart
+email-validator
+APScheduler>=3.10,<4
+cryptography
+httpx
+pytest
+
+pwdlib[argon2]
+PyJWT
